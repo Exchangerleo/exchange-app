@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T05:51:29Z",
+  "updated": "2026-11-29T06:55:30Z",
   "sources": [
     "open.er-api.com",
     "coingecko.com"
@@ -20,9 +20,9 @@
   },
   "usdValue": {
     "USDT": 0.99934,
-    "USDC": 0.999715,
-    "BTC": 59477.0,
-    "ETH": 1649.78,
+    "USDC": 0.999734,
+    "BTC": 59428.0,
+    "ETH": 1648.77,
     "TON": 3
   }
 }
